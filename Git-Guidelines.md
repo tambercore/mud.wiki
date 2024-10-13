@@ -31,4 +31,6 @@ To ensure transparency and collaboration, follow these steps to update your `iss
    - Document any changes or new features added in the PR.
    - Update relevant sections of your project documentation.
 
+6. **Make up make up never do it again!**
+
 By following these steps, we maintain a clear record of changes and foster a collaborative environment.
